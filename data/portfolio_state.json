@@ -3,7 +3,7 @@
   "createdAt": "2026-05-21",
   "budget": 30000,
   "targetPositions": 12,
-  "lastRefresh": "2026-12-29T03:31:13+00:00",
+  "lastRefresh": "2026-12-30T01:48:36+00:00",
   "positions": [
     {
       "ticker": "KCB",
@@ -3133,6 +3133,27 @@
         "GRID": 160.98,
         "KCB": 0.5132,
         "SPY": 738.58
+      }
+    },
+    {
+      "date": "2026-12-30T01:48:36+00:00",
+      "portfolioValue": 22930.78,
+      "totalInvested": 30005.82,
+      "spyBenchmarkValue": 29443.56,
+      "prices": {
+        "MTNOY": 12.67,
+        "IVN.TO": 4.23141,
+        "MP": 42.77,
+        "LZM": 3.88,
+        "FRVO": 16.93,
+        "ORA": 84.79,
+        "MHVYF": 21.45,
+        "TLN": 445.02,
+        "SMSN.L": 1179.5,
+        "REMX": 47.34,
+        "GRID": 160.55,
+        "KCB": 0.5132,
+        "SPY": 736.27
       }
     }
   ],
